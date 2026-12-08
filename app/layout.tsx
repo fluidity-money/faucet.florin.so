@@ -15,10 +15,10 @@ export const metadata: Metadata = {
     description: "Get testnet funds for Florin on Robinhood Chain.",
     images: [
       {
-        url: "/opengraph.png",
+        url: "/opengraph-v2.png",
         width: 1200,
         height: 630,
-        alt: "Florin Faucet — testnet funds for Florin on Robinhood Chain",
+        alt: "Free testnet SPY to try Florin.",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     creator: "@FlorinProtocol",
     title: "Florin Faucet",
     description: "Get testnet funds for Florin on Robinhood Chain.",
-    images: ["/opengraph.png"],
+    images: ["/opengraph-v2.png"],
   },
 };
 
